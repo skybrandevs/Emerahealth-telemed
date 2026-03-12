@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Questionnaire Flow</title>
+<link rel="stylesheet" href="css/index.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+ <div id="questionHeader">
+ <div class="container">
+<div class="navbar-custom d-flex justify-content-between align-items-center">
+    <div class="m-0 fw-bold"><img src="images/logo.svg" class="img-fluid logo"></div>
+    <button class="btn btn-outline-secondary btn-sm"><img src="images/global.svg" class="img-fluid global">EN<img src="images/arrow-down.svg" class="img-fluid arrow"></button>
+</div>
+</div>
+<div class="hero"></div>
+
+<div class="content-wrapper">
+
+    <!-- Header Row -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div role="button" onclick="prevStep()" class="back"><span><img src="images/arrow-left.svg" class="img-fluid arrow-left"></span> BACK</div>
+
+        <!-- Animated Progress Ring -->
+        <svg class="progress-ring">
+            <circle class="progress-bg" cx="30" cy="30" r="24"></circle>
+            <circle class="progress-bar" cx="30" cy="30" r="24"></circle>
+            <text x="50%" y="54%" text-anchor="middle" font-size="14" fill="#333" dy=".3em" id="progressText">1/3</text>
+        </svg>
+    </div>
+</div>
+</div>
+<!--end-->
+
+  <!-- STEP 1 -->
+   
+<div class="content-wrapper-2">
+  <div class="step active" data-step="1">
+        <h1 class="main-title">What is your primary health goal?</h1>
+        <p class="subtitle">Select what matters most to you</p>
+<div class="liner"></div>
+        <div class="mt-5">
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Lose Weight</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Improve General Physical Health</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Improve another Health Condition</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Increase Energy for daily activities</label></div>
+                        <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Improve confidence about my appearance</label></div>
+                                    <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Others</label></div>
+                                           <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">All of the Above</label></div>
+        </div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+<!-- STEP 2 summary animation-->
+
+    <div class="step info-step questionnaire-page" data-step="2">
+
+    <div class="info-screen">
+
+
+       <div class="d-flex justify-content-between align-items-center mb-4 push">
+        <img src="images/logo.svg" class="img-fluid">
+        <div role="button" onclick="prevStep()" class="back"><span><img src="images/arrow-left.svg" class="img-fluid arrow-left"></span> BACK</div>
+      </div>
+
+
+        <h1 class="big-percent">83%</h1>
+
+        <h3 class="info-title">
+of patients report that weight loss medication helps them achieve their goals more effectively.
+        </h3>
+
+        <p class="info-sub">
+Medication can help support your metabolism and may make it easier to manage your weight loss journey.
+        </p>
+
+        <div class="continue-wrapper text-end mt-5">
+            <button class="continue-btn text-white" onclick="nextStep()">CONTINUE <img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+
+</div>
+
+<!--end-->
+
+ <!-- STEP 3 -->
+   
+<div class="content-wrapper-2">
+  <div class="step" data-step="3">
+        <h1 class="main-title">What state do you live in?</h1>
+        <p class="subtitle">We need to verify our services are available in your location</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"><label class="form-check-label" for="radioDefault1">Alabama</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"><label class="form-check-label" for="radioDefault2">Alaska</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault3"><label class="form-check-label" for="radioDefault3">Arizona</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault4"><label class="form-check-label" for="radioDefault4">Araskana</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault5"><label class="form-check-label" for="radioDefault5">California</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault6"><label class="form-check-label" for="radioDefault6">Colorado</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault7"><label class="form-check-label" for="radioDefault7">Connecticut</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault8"><label class="form-check-label" for="radioDefault1">Los Angeles</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault9"><label class="form-check-label" for="radioDefault1">New York City</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault10"><label class="form-check-label" for="radioDefault1">Miami</label></div>
+        </div>
+
+        <div class="continue-wrapper sticky-bottom">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+<!--end-->
+
+   <!-- STEP 4 -->
+<div class="content-wrapper-2">
+    <div class="step" data-step="4">
+        <h1 class="main-title">What's your date of birth?</h1>
+        <p class="subtitle">We need to verify you're at least 18 years old</p>
+
+        <input type="date" class="form-control mt-4 date">
+
+        <div class="continue-wrapper">
+       <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+ <!-- STEP 5 -->
+   
+<div class="content-wrapper-2">
+  <div class="step" data-step="5">
+        <h1 class="main-title">What's your gender at birth?</h1>
+        <p class="subtitle">This helps us provide personalized care</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"><label class="form-check-label" for="radioDefault1">Male</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"><label class="form-check-label" for="radioDefault2">Female</label></div>
+        </div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+<!--STEP 6-->
+
+  <div class="step info-step" data-step="6">
+   <div class="container">
+<div class="navbar-custom d-flex justify-content-between align-items-center">
+    <div class="m-0 fw-bold"><img src="images/logo.svg" class="img-fluid logo"></div>
+    <button class="btn btn-outline-secondary btn-sm"><img src="images/global.svg" class="img-fluid global">EN<img src="images/arrow-down.svg" class="img-fluid arrow"></button>
+</div>
+</div>
+
+  <div class="content-wrapper-2">
+    <div class="d-flex justify-content-between align-items-center mb-4 push-2">
+       
+        <div role="button" onclick="prevStep()" class="back"><span><img src="images/exit.svg" class="img-fluid arrow-left"></span>EXIT</div>
+      </div>
+        <h1 class="main-title">Let’s get started</h1>
+        <p class="subtitle">Enter a valid email address to continue</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control email" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="E.g john@domain.com">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+
+        </div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+
+<!--end-->
+
+
+<!--STEP 7-->
+
+  <div class="step info-step" data-step="7">
+   <div class="container">
+<div class="navbar-custom d-flex justify-content-between align-items-center">
+    <div class="m-0 fw-bold"><img src="images/logo.svg" class="img-fluid logo"></div>
+    <button class="btn btn-outline-secondary btn-sm"><img src="images/global.svg" class="img-fluid global">EN<img src="images/arrow-down.svg" class="img-fluid arrow"></button>
+</div>
+</div>
+
+  <div class="content-wrapper-2">
+    <div class="d-flex justify-content-between align-items-center mb-4 push-2">
+       
+        <div role="button" onclick="prevStep()" class="back"><span><img src="images/exit.svg" class="img-fluid arrow-left"></span>EXIT</div>
+      </div>
+        <h1 class="main-title">Create your account</h1>
+        <p class="subtitle">Just a few details to get you started</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       
+    <label for="exampleInputEmail1" class="form-label">Email address</label> <span class="float-right" onclick="prevStep()" role="button">Edit</span>
+    <input type="email" class="form-control general" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="E.g john@domain.com">
+
+    <label for="exampleInputEmail1" class="form-label dd-2">First Name</label>
+    <input type="email" class="form-control general" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter here">
+
+  <label for="exampleInputEmail1" class="form-label dd-2">Last Name</label>
+    <input type="email" class="form-control general" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter here">
+
+    <label for="exampleInputEmail1" class="form-label dd-2">Mobile Number</label>
+    <input type="number" class="form-control general" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Type your number">
+
+        </div>
+
+          <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label-2">By providing my phone number and email, I consent to receive automated text messages, calls, and emails from this practice for appointment reminders, health information, and marketing purposes. I understand that consent is not required to purchase services and I can opt out at any time. Message and data rates may apply. I agree to the<span class="oo"> Privacy Policy</span> and <span class="oo">Terms of Service.</span></label></div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+
+<!--end-->
+
+<!--STEP 8-->
+
+  <div class="step info-step questionnaire-page" data-step="8">
+
+    <div class="info-screen">
+
+
+       <div class="d-flex justify-content-between align-items-center mb-4 push">
+        <img src="images/logo.svg" class="img-fluid">
+        <div role="button" onclick="prevStep()" class="back"><span><img src="images/arrow-left.svg" class="img-fluid arrow-left"></span> BACK</div>
+      </div>
+
+
+        <h1 class="big-percent">Welcome, <br> Chidubem</h1>
+
+    <p class="info-sub">
+Let's get to know you better with a few health questions so we can create a treatment plan that's perfectly tailored for you. 
+        </p>
+
+        <div class="continue-wrapper text-end mt-5">
+            <button class="continue-btn text-white" onclick="nextStep()">CONTINUE <img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+
+</div>
+
+
+<!--end-->
+
+
+
+<!--STEP 9-->
+<div class="content-wrapper-2">
+    <div class="step" data-step="9">
+        <h1 class="main-title">What is your current height and weight?</h1>
+        <p class="subtitle">We'll calculate your BMI to check your eligibility.</p>
+<div class="liner"></div>
+      <label class="form-label push-2">Weight (kg)</label>
+<input type="number" id="weight" class="form-control mb-4 general" placeholder="Enter your Weight">
+
+<label class="form-label">Height (ft)</label>
+<input type="number" id="height" class="form-control mb-4 general" placeholder="Enter in Decimals e.g 6.0, 6.1">
+
+<div class="mt-4">
+<div class="d-flex justify-content-between">
+<span class="bmi">Your BMI Result</span>
+<span id="bmiText">No result</span>
+</div>
+
+<div class="bmi-bar mt-2">
+<div class="bmi-progress" id="bmiProgress"></div>
+</div>
+
+<div class="bmi-labels mt-2 d-flex justify-content-between">
+  
+<span><img src="images/polygon.svg" class="img-fluid polygon"><small>Underweight<br>&lt;18.5</small></span>
+
+<span><img src="images/polygon.svg" class="img-fluid polygon"><small>Normal<br>18.5-24.9</small></span>
+<span><img src="images/polygon.svg" class="img-fluid polygon"><small>Overweight<br>25-29.9</small> </span>
+<span><img src="images/polygon.svg" class="img-fluid polygon"><small>Obese<br>≥30</small> </span>
+</div>
+
+
+
+<!-- CONDITIONAL QUESTION -->
+<div id="medicationQuestion" class="mt-5" style="display:none;">
+
+<p>Are you currently on weight loss medication?</p>
+
+<label class="me-4">
+<input type="radio" name="medication" class="form-check-input" > Yes
+</label>
+
+<label>
+<input type="radio" name="medication" class="form-check-input" > No
+</label>
+
+</div>
+
+        <div class="continue-wrapper">
+       <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+ <!-- STEP 10 -->
+   
+<div class="content-wrapper-2">
+  <div class="step" data-step="10">
+        <h1 class="main-title">What is your weight loss goal?</h1>
+        <p class="subtitle">This helps us determine the best treatment plan for you.</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"><label class="form-check-label" for="radioDefault1">1 - 20 lbs</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"><label class="form-check-label" for="radioDefault2">21 - 50 lbs</label></div>
+                <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"><label class="form-check-label" for="radioDefault2">50 +  lbs</label></div>
+                        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"><label class="form-check-label" for="radioDefault2">I haven’t Decided yet</label></div>
+        </div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+</div>
+
+<!--end-->
+
+
+<!--STEP 11 summary animation-->
+
+    <div class="step info-step weight-graph-step questionnaire-page" data-step="11">
+
+    <div class="info-screen">
+
+
+       <div class="d-flex justify-content-between align-items-center mb-4 push">
+        <img src="images/logo.svg" class="img-fluid">
+        <div role="button" onclick="prevStep()" class="back"><span><img src="images/arrow-left.svg" class="img-fluid arrow-left"></span> BACK</div>
+      </div>
+
+
+        <h1 class="big-percent">381 lbs.</h1>
+
+<div class="weight-graph-card">
+
+<svg viewBox="0 0 800 300" class="weight-chart">
+
+<defs>
+<linearGradient id="lineGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#7fb4ff"/>
+<stop offset="100%" stop-color="#b3d1ff"/>
+</linearGradient>
+</defs>
+
+<!-- glowing path -->
+<path id="weightPath"
+d="M50 120 C200 40 350 220 520 180 S720 230 750 210"
+fill="none"
+stroke="url(#lineGlow)"
+stroke-width="6"
+stroke-linecap="round"
+/>
+
+<!-- progress dot -->
+<circle id="progressDot" cx="50" cy="120" r="9" fill="white" />
+
+</svg>
+
+<!-- start weight -->
+<div class="weight-start">
+<span id="startWeight">400.999</span> lbs
+</div>
+
+<!-- goal card -->
+<div class="goal-card" id="goalCard">
+<div class="goal-weight">
+<span id="goalWeight">381</span> lbs
+</div>
+<div class="goal-label">Goal Weight</div>
+<div class="goal-emoji">😊</div>
+</div>
+
+</div>
+
+        <p class="info-sub">
+381 Lbs, is achieveable, Chidubem. Emera's Health Prescription program is scientifically proven to help you reach your goal weight 58.5% faster.*
+        </p>
+
+        <div class="continue-wrapper text-end mt-5">
+            <button class="continue-btn text-white" onclick="nextStep()">CONTINUE <img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+
+</div>
+
+<!--end-->
+
+ 
+
+ <!-- STEP 12 -->
+   
+<div class="content-wrapper-2">
+  <div class="step" data-step="12">
+        <h1 class="main-title">Have you undergone bariatric or gastric bypass surgery?</h1>
+        <p class="subtitle">This helps us ensure your safety and determine the best treatment option</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       <div class="form-check"><input  class="form-check-input" type="radio" name="surgery" value="no"><label class="form-check-label" for="radioDefault1">No</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="surgery" value="yes" id="surgeryYes"><label class="form-check-label" for="radioDefault2">Yes</label></div>
+        </div>
+
+    
+
+<!-- Hidden follow up questions -->
+
+<div id="surgeryDetails" class="conditional-fields">
+
+<div class="option-group">
+
+<p class="inner-question">Was the surgery within the past 6 months?</p>
+
+ 
+       <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"><label class="form-check-label" for="radioDefault1">Yes</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"><label class="form-check-label" for="radioDefault2">No</label></div>
+      
+
+</div>
+
+
+<div class="input-group">
+
+<label>Provide details about your surgery</label>
+</div>
+
+<textarea placeholder="Type of surgery, date, complications..."
+></textarea>
+
+
+
+</div>
+
+        <div class="continue-wrapper sticky-bottom">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+  <!-- STEP 13 -->
+   
+<div class="content-wrapper-2">
+  <div class="step active" data-step="13">
+        <h1 class="main-title">Do you have any of these conditions?</h1>
+        <p class="subtitle">This helps us ensure your safety</p>
+<div class="liner"></div>
+        <div class="mt-5">
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">None of the above</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Hypertension</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Gallbladder dieses </label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Improve another health Condition</label></div>
+                        <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Improve confidence about my appearance</label></div>
+                                <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Increase Energy for daily activities</label></div>
+                                    <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Others</label></div>
+        
+ <div class="input-group">
+
+<label>Tell us more about your medical conditions:</label>
+</div>
+
+<textarea placeholder="Describe your Conditions,Medications & When Diagnosed"
+></textarea>                      
+        </div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+
+<!-- STEP 14 -->
+   
+<div class="content-wrapper-2">
+  <div class="step" data-step="14">
+        <h1 class="main-title">Do you have any other medical conditions not already listed?</h1>
+        <p class="subtitle">Be as specific as possible with any relevant details</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       <div class="form-check"><input  class="form-check-input" type="radio" name="surger" value="no"><label class="form-check-label" for="radioDefault1">No</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="surger" value="yes" id="surgerYes"><label class="form-check-label" for="radioDefault2">Yes</label></div>
+        </div>
+
+    
+
+<!-- Hidden follow up questions -->
+
+<div id="surgerDetails" class="conditional-fields">
+
+
+<div class="input-group">
+
+<label>List any additional medical conditions</label>
+</div>
+
+<textarea placeholder="List any other medical conditions..."
+></textarea>
+
+
+
+</div>
+
+        <div class="continue-wrapper sticky-bottom">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+
+ <!-- STEP 15 -->
+   
+<div class="content-wrapper-2">
+  <div class="step" data-step="15">
+        <h1 class="main-title">Do you have any medication allergies?</h1>
+        <p class="subtitle">List all medications you are allergic to</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       <div class="form-check"><input  class="form-check-input" type="radio" name="xx" value="no"><label class="form-check-label" for="radioDefault1">No, I don’t have any Medication Alergies</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="xx" value="yes" id="xxYes"><label class="form-check-label" for="radioDefault2">Yes, I have Medication Alergies</label></div>
+        </div>
+
+    
+
+<!-- Hidden follow up questions -->
+
+<div id="xxDetails" class="conditional-fields">
+
+<div class="option-group">
+
+<p class="inner-question">Are you allergic to any GLP-medications(Ozempic, Wegovy, Mounjaro, Zepbound, Sexenda or Truicity)?</p>
+
+ 
+       <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"><label class="form-check-label" for="radioDefault1">Yes</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"><label class="form-check-label" for="radioDefault2">No</label></div>
+      
+
+</div>
+
+
+<div class="input-group">
+
+<label>List all Medications you are allergic to:</label>
+</div>
+
+<textarea placeholder="List all medications you're allergic to.."
+></textarea>
+
+
+
+</div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+  <!-- STEP 16 -->
+   
+<div class="content-wrapper-2">
+  <div class="step active" data-step="16">
+        <h1 class="main-title">Are you currently taking any of these medications?</h1>
+        <p class="subtitle">Select Option</p>
+<div class="liner"></div>
+        <div class="mt-5">
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">None</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox"><label class="form-check-label">Insulin</label></div>
+        </div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+
+ <!-- STEP 17 -->
+   
+<div class="content-wrapper-2">
+  <div class="step" data-step="17">
+        <h1 class="main-title">Have you taken any Weight Loss medication before?</h1>
+        <p class="subtitle">Please share details about your previous weight loss medication to help us provide the best care.</p>
+<div class="liner"></div>
+        <div class="mt-5">
+       <div class="form-check"><input  class="form-check-input" type="radio" name="rr" value="no"><label class="form-check-label" for="radioDefault1">I haven’t taken weight loss Medications</label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="rr" value="yes" id="rrYes"><label class="form-check-label" for="radioDefault2">Yes, I am currently taken or have taken weight loss Medications</label></div>
+        </div>
+
+    
+
+<!-- Hidden follow up questions -->
+
+<div id="rrDetails" class="conditional-fields">
+
+<div class="option-group">
+
+<p class="inner-question">Which Medications where you last on?</p>
+
+ 
+  <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"><label class="form-check-label" for="radioDefault1">Semaglutide</label></div>
+ <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"><label class="form-check-label" for="radioDefault2">Tirzepatide</label></div>
+   <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault3"><label class="form-check-label" for="radioDefault3">Liraglutide</label></div>
+ <div class="form-check"><input class="form-check-input" type="radio" name="radioDefault" id="radioDefault4"><label class="form-check-label" for="radioDefault4">Other</label></div>
+      
+</div>
+</div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+
+<!-- STEP 18 -->
+   
+<div class="content-wrapper-2">
+  <div class="step" data-step="18">
+        <h1 class="main-title">Current Medications</h1>
+        <p class="subtitle">Some medications may affect your eligibility</p>
+<div class="liner"></div>
+        <div class="mt-5">
+             <p class="subtitle">Are you currently taking any medications?</p>
+       <div class="form-check"><input  class="form-check-input" type="radio" name="oo" value="no"><label class="form-check-label" for="radioDefault1">No, I don’t take any medications </label></div>
+        <div class="form-check"><input class="form-check-input" type="radio" name="oo" value="yes" id="ooYes"><label class="form-check-label" for="radioDefault2">Yes, I take medications</label></div>
+        </div>
+
+    
+
+<!-- Hidden follow up questions -->
+
+<div id="ooDetails" class="conditional-fields">
+
+
+<div class="input-group">
+
+<label>List all medications, vitamins and Supplements</label>
+</div>
+
+<textarea placeholder="List all medications..."
+></textarea>
+
+
+
+</div>
+
+        <div class="continue-wrapper sticky-bottom">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+  <!-- STEP 19 -->
+   
+<div class="content-wrapper-2">
+  <div class="step active" data-step="19">
+        <h1 class="main-title">Anything else you'd like your doctor to know?</h1>
+        <p class="subtitle">Share any additional information, questions, or concerns that may be helpful for your consultation.</p>
+<div class="liner"></div>
+        <div class="mt-5">
+
+<div class="input-group">
+
+<label>Type in your notes here</label>
+</div>
+
+<textarea placeholder="Optional, only include what you think is important to share..."
+></textarea>
+
+
+           </div>
+
+        <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">CONTINUE<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+    </div>
+</div>
+<!--end-->
+
+
+
+  <!-- STEP 20 -->
+   
+<div class="content-wrapper-2">
+
+<div class="step info-step" data-step="20">
+
+
+
+   <div class="d-flex justify-content-between align-items-center mb-4 push">
+        <img src="images/logo.svg" class="img-fluid">
+        <div role="button" onclick="prevStep()" class="back"><span><img src="images/arrow-left.svg" class="img-fluid arrow-left"></span> BACK</div>
+      </div>
+
+<h1 class="main-title">Your medication plan is ready!</h1>
+<p class="subtitle">Your goal weight is achievable.</p>
+
+
+<!-- RESULT GRAPH -->
+
+<div class="summary-graph">
+
+<div class="graph-start">
+147 lbs
+<span>Today</span>
+</div>
+
+<div class="graph-goal">
+Your Goal
+<span>is 100 lbs </span>
+</div>
+
+</div>
+
+
+<p class="summary-text">
+Our prescription program is scientifically proven to help patients reach their goal weight significantly faster than lifestyle changes alone.
+</p>
+
+
+<!-- RECOMMENDED PLAN -->
+
+<div class="plan-card">
+
+<div class="plan-badge">OUR RECOMMENDATION</div>
+
+<div class="plan-header">
+
+<img src="images/testo_img.png" class="plan-img img-fluid">
+
+<div>
+
+<h3>Tirzepatide Injections</h3>
+<p>High Dose Personalized / Compounded</p>
+
+<div class="plan-price">
+<span class="old-price">$599</span>
+<span class="new-price">$198/mo</span>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="plan-features">
+
+<span>Avg 22% weight loss</span>
+<span>Weekly injection</span>
+<span>Clinically proven</span>
+
+</div>
+
+ <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">Continue to Checkout<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+
+</div>
+
+
+<!-- OTHER OPTION -->
+
+<h4 class="mt-new">Other Available Options</h4>
+
+<div class="plan-card alt">
+
+<div class="plan-header">
+
+<img src="images/cardio_balance.jpg" class="plan-img img-fluid">
+
+<div>
+
+<h3>Tirzepatide Orals</h3>
+
+<div class="plan-price">
+<span class="new-price">$198/mo</span>
+</div>
+
+</div>
+
+</div>
+
+<div class="plan-features">
+
+<span>Daily medication</span>
+<span>No injections</span>
+<span>Convenient</span>
+
+</div>
+
+ <div class="continue-wrapper">
+            <button class="continue-btn" onclick="nextStep()">Select & Continue to Checkout<img src="images/arrow-right.svg" class="img-fluid arrow-right"></button>
+        </div>
+
+</div>
+
+
+<!-- WHATS INCLUDED -->
+
+<h4 class="mt-new">What's included</h4>
+
+<div class="included-grid">
+
+<div class="included-item">
+Your custom GLP-1 dose
+</div>
+
+<div class="included-item">
+Syringes if injectable
+</div>
+
+<div class="included-item">
+Alcohol wipes
+</div>
+
+<div class="included-item">
+Access to doctor support
+</div>
+
+</div>
+
+
+<!-- JOURNEY TIMELINE -->
+
+<h4 class="mt-new">Your journey</h4>
+
+<div class="journey">
+
+<div class="journey-step">
+<strong>Month 1-3</strong>
+<p>Early wins. Lose 5-9% body weight.</p>
+</div>
+
+<div class="journey-step">
+<strong>Month 4-6</strong>
+<p>Adjusting to medication.</p>
+</div>
+
+<div class="journey-step">
+<strong>Month 7-9</strong>
+<p>Major shift. Lose 13-17% body weight.</p>
+</div>
+
+<div class="journey-step">
+<strong>Month 10-12</strong>
+<p>Goal range: 15-25% body weight.</p>
+</div>
+
+</div>
+
+
+<!-- WHAT HAPPENS NEXT -->
+
+<h4 class="mt-new">What happens next?</h4>
+
+<div class="next-steps">
+
+<div class="next-item">
+<strong>Physician Review</strong>
+<p>Your medical form is reviewed by a doctor.</p>
+</div>
+
+<div class="next-item">
+<strong>Prescription Approval</strong>
+<p>Approved within 24-48 hours.</p>
+</div>
+
+<div class="next-item">
+<strong>Medication Shipping</strong>
+<p>Medication shipped directly to you.</p>
+</div>
+
+<div class="next-item">
+<strong>Monthly Refills</strong>
+<p>Your plan renews monthly.</p>
+</div>
+
+<div class="next-item">
+<strong>Unlimited Support</strong>
+<p>Access to doctors and care team.</p>
+</div>
+
+</div>
+
+</div>
+</div>
+
+    </div>
+
+<!--end-->
+
+
+
+
+  <!-- STEP 21 -- cart -->
+   
+<div class="content-wrapper-2">
+
+<div class="step info-step checkout-step" data-step="21">
+
+
+
+
+   <div class="d-flex justify-content-between align-items-center mb-4 push">
+        <img src="images/logo.svg" class="img-fluid">
+        <div role="button" onclick="prevStep()" class="back"><span><img src="images/arrow-left.svg" class="img-fluid arrow-left"></span> BACK</div>
+      </div>
+
+<h1 class="main-title">Complete your Order</h1>
+<p class="subtitle">Secure checkout for your treatment</p>
+
+
+
+<div class="checkout-container">
+
+<div class="checkout-grid">
+
+
+
+<!-- LEFT SIDE -->
+<div class="checkout-left">
+
+<!-- PLAN SELECTION -->
+
+<h4 class="section-title">Select Your Treatment Plan</h4>
+
+<div class="plan-option active ">
+
+<div class="plan-radio form-check-input"></div>
+
+<div class="plan-content">
+
+<h5>Month to Month</h5>
+
+<p class="plan-price">
+<span class="old">$396</span>
+$296.00/mo
+</p>
+
+<p class="plan-desc">
+Free expedited shipping + provider oversight & support 
+</p>
+<span class="tag">No Commitment | Limited time offer</span> 
+
+</div>
+
+</div>
+
+
+<div class="plan-option">
+
+<div class="plan-radio form-check-input"></div>
+
+<div class="plan-content">
+
+<h5>3 Month Supply</h5>
+
+<p class="plan-price">
+<span class="old">$396</span>
+$248.00/mo
+</p>
+
+<p class="plan-desc">
+Lock in savings with our most popular plan + Free expedited shipping + provider oversight and support
+</p>
+<span class="tag">Most Popular | Save 15%</span>
+
+</div>
+
+</div>
+
+
+<div class="plan-option">
+
+<div class="plan-radio form-check-input"></div>
+
+<div class="plan-content">
+
+<h5>6 Month Supply</h5>
+
+<p class="plan-price">
+<span class="old">$396</span>
+$198.00/mo
+</p>
+
+<p class="plan-desc">
+Best value with biggest savings/Incredible deal + Free expedited shipping + Shipped 3 months at a time + provider oversight and support
+</p>
+<span class="tag">Best Value | Save 20%</span> 
+
+</div>
+
+</div>
+
+
+<!-- SHIPPING -->
+
+<h4 class="section-title mt-4">Shipping Information</h4>
+
+<input class="form-control mb-3 rr" placeholder="Street Address">
+
+<input class="form-control mb-3 rr" placeholder="Apartment, suite (optional)">
+
+<div class="row">
+
+<div class="col-6">
+<input class="form-control mb-3 rr" placeholder="City">
+</div>
+
+<div class="col-6">
+<select class="form-control mb-3 rr">
+<option>Select State</option>
+</select>
+</div>
+
+</div>
+
+<input class="form-control mb-4 rr" placeholder="ZIP Code">
+
+
+<!-- PAYMENT -->
+
+<h4 class="section-title">Payment Information</h4>
+
+<div class="payment-box">
+<p class="pp">Secure, fast checkout with Link</p>
+<input class="form-control mb-3 rr" placeholder="Card Number">
+
+<div class="row">
+
+<div class="col-4">
+<input class="form-control rr" placeholder="MM/YY">
+</div>
+
+<div class="col-4">
+<input class="form-control rr" placeholder="CVC">
+</div>
+
+<div class="col-4">
+<input class="form-control rr" placeholder="ZIP">
+</div>
+<p class="pr">By providing your card information, you allow Vital Step to charge your card for future payments in accordance with their terms.</p>
+</div>
+
+</div>
+
+
+<button class="checkout-btn mt-4">
+Complete Order
+</button>
+<p class="terms-1">A licensed healthcare provider will review your information and ensure that the treatment is right for you before any prescription is written.</p>
+</div>
+
+  <!-- RIGHT SIDE -->
+
+<div class="checkout-right">
+
+<div class="summary-card">
+
+<h4>Order Summary</h4>
+
+<div class="summary-product">
+
+<img src="images/testo_img.png" class="img-fluid">
+
+<div>
+
+<strong>Tirzepatide Injections</strong>
+<p>Personalized Compounded Medication</p>
+
+</div>
+
+</div>
+
+<div class="summary-row">
+<span>Month to Month</span>
+<span>$296</span>
+</div>
+
+<div class="summary-row total">
+<span>Due Today</span>
+<span>$0</span>
+</div>
+
+<p class="summary-note">
+Only charged if prescribed by a licensed physician.
+</p>
+<span>We'll Securely pre-authorize your payment method for the amount shown. You will only 
+  be charged if a licensed physician prescribes your medication after reviewing your medical information.
+</span>
+
+</div>
+<p class="dd"><strong class="classic">Payment Authorisation:</strong> We'll securely pre-authorise your payment method for the amount shown.</p>
+<p class="dd"><strong class="classic">Medical Disclaimer</strong> By Submiting this form, I comfirm that all information provided is accurate and complete to the best of my knowledge. I understand that providing complete and honest medical information is essential for safe treatment.</strong></p>
+<p class="dd"><strong class="classic">By completing checkout, you agree to our <span>Terms of services</span> and <span>Privacy.</span></strong></p>
+<p class="dd">*Product Packaging may vary. Prescriptions will be fulfiled by a licensed compouding phamarcy.</p>
+</div>
+
+
+
+
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+</div>
+
+
+
+
+
+<script src="/js/state.js"></script>
+<script src="/js/hidden.js"></script>
+<script src="/js/bmi.js"></script>
+
+
+</body>
+</html>
